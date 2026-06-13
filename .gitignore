@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+uv.lock
+
+# Node / TypeScript
+node_modules/
+dist/
+
+# OS
+.DS_Store

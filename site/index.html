@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LangGraph: Beginner → Mastery</title>
+  <meta name="description" content="Interactive companion for the LangGraph 80/20 course — diagrams, code, and quizzes." />
+
+  <!-- Code highlighting (Prism). Loads from CDN; the page still works without it. -->
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button id="menuToggle" aria-label="Toggle menu">☰</button>
+
+  <aside id="sidebar">
+    <div class="brand">
+      <span class="logo">🧠</span>
+      <div>
+        <div class="brand-title">LangGraph</div>
+        <div class="brand-sub">Beginner → Mastery</div>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-bar"><div id="progressFill"></div></div>
+      <div id="progressText" class="progress-text">0 / 13 modules done</div>
+    </div>
+    <nav id="nav"></nav>
+    <button id="resetBtn" class="reset-btn">Reset progress</button>
+  </aside>
+
+  <main id="main">
+    <div id="content"></div>
+    <div class="pager">
+      <button id="prevBtn" class="pager-btn">← Previous</button>
+      <button id="nextBtn" class="pager-btn">Next →</button>
+    </div>
+    <footer class="foot">
+      Companion to the <code>tut-langgraphs</code> course · Full lessons in <code>/lessons</code> ·
+      Runnable code in <code>/python</code> &amp; <code>/typescript</code>
+    </footer>
+  </main>
+
+  <!-- Mermaid diagrams (CDN). The page degrades gracefully if it can't load. -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <!-- Prism components, in dependency order. -->
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-core.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-clike.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-typescript.min.js"></script>
+
+  <script src="course-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

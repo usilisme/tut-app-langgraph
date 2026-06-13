@@ -1,0 +1,12 @@
+# Core
+langgraph>=0.2.50
+langchain-core>=0.3.0
+python-dotenv>=1.0.1
+
+# Providers (install all; you only USE the one you configure)
+langchain-anthropic>=0.3.0
+langchain-openai>=0.2.0
+langchain-ollama>=0.2.0
+
+# Note: the capstone's web search uses only the Python standard library (urllib),
+# so no extra search package is required.
